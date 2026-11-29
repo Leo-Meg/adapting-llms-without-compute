@@ -5,7 +5,7 @@ Traits, transfert, LoRA, apprentissage en contexte et sélection d'exemples, tou
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 2 sur 5.
+> **État du dépôt** — étape 3 sur 5.
 
 ---
 
@@ -33,8 +33,9 @@ Je commence par ce que notre rendu ne contenait pas : la méthode simple.
 |---|---|---|---:|---|
 | **1** | La référence à battre : traits et régression logistique | `src/donnees.py`, `src/traits.py` | 26 | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
 | **2** | Apprentissage par transfert : trois régimes, et une leçon de méthode | `src/transfert.py` | 14 | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
+| **3** | LoRA : six lignes de `peft`, expliquées | `src/lora.py` | 18 | [`lora`](notes/lora.md) |
 
-**40** tests au total.
+**58** tests au total.
 
 ---
 
@@ -46,15 +47,19 @@ Le premier mot seul, 70 dimensions, bat un sac de mots complet de 274 dimensions
 **2. Apprentissage par transfert : trois régimes, et une leçon de méthode**  
 Le témoin « depuis zéro » atteint 0,379 contre 0,407 pour le fine-tuning complet, avec σ = 0,086 sur un test de 28 exemples. Le tableau ne désigne aucun vainqueur, et nous l'écrivons.
 
+**3. LoRA : six lignes de `peft`, expliquées**  
+Le rang 1 suffit déjà : 3,7 % des paramètres atteignent 0,369. Et sur un fine-tuning complet, 8 directions SVD sur 64 capturent 88,7 % de `ΔW` — LoRA est une hypothèse sur l'adaptation, et elle est vérifiable.
+
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.transfert
+python -m src.lora
 
 python -m tests.test_traits
 python -m tests.test_transfert
+python -m tests.test_lora
 ```
 
 ---
