@@ -5,7 +5,7 @@ Traits, transfert, LoRA, apprentissage en contexte et sélection d'exemples, tou
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 3 sur 5.
+> **État du dépôt** — étape 4 sur 5.
 
 ---
 
@@ -34,8 +34,9 @@ Je commence par ce que notre rendu ne contenait pas : la méthode simple.
 | **1** | La référence à battre : traits et régression logistique | `src/donnees.py`, `src/traits.py` | 26 | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
 | **2** | Apprentissage par transfert : trois régimes, et une leçon de méthode | `src/transfert.py` | 14 | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
 | **3** | LoRA : six lignes de `peft`, expliquées | `src/lora.py` | 18 | [`lora`](notes/lora.md) |
+| **4** | Apprentissage en contexte, et sa fragilité | `src/contexte.py` | 23 | [`apprentissage-en-contexte`](notes/apprentissage-en-contexte.md) |
 
-**58** tests au total.
+**81** tests au total.
 
 ---
 
@@ -50,16 +51,20 @@ Le témoin « depuis zéro » atteint 0,379 contre 0,407 pour le fine-tuning com
 **3. LoRA : six lignes de `peft`, expliquées**  
 Le rang 1 suffit déjà : 3,7 % des paramètres atteignent 0,369. Et sur un fine-tuning complet, 8 directions SVD sur 64 capturent 88,7 % de `ΔW` — LoRA est une hypothèse sur l'adaptation, et elle est vérifiable.
 
+**4. Apprentissage en contexte, et sa fragilité**  
+Un seul exemple bien choisi (0,464) bat quarante-huit exemples au hasard (0,250). Notre conclusion de M2 n'était pas fausse, elle était indéterminée : nous avions mesuré un point d'une distribution dont l'étendue dépasse l'écart que nous rapportions.
+
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.lora
+python -m src.contexte
 
 python -m tests.test_traits
 python -m tests.test_transfert
 python -m tests.test_lora
+python -m tests.test_contexte
 ```
 
 ---
