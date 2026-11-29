@@ -5,7 +5,7 @@ Features, transfer, LoRA, in-context learning and example selection, all reimple
 **Léo Mégret**  
 MSc Computational Linguistics, Université Paris Cité
 
-> **Repository status** — step 2 of 5.
+> **Repository status** — step 3 of 5.
 
 ---
 
@@ -31,8 +31,9 @@ I start with what our submission did not contain: the simple method.
 |---|---|---|---:|---|
 | **1** | The baseline to beat: features and logistic regression | `src/donnees.py`, `src/traits.py` | 26 | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
 | **2** | Transfer learning: three regimes, and a lesson in method | `src/transfert.py` | 14 | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
+| **3** | LoRA: six lines of `peft`, explained | `src/lora.py` | 18 | [`lora`](notes/lora.md) |
 
-**40** tests in total.
+**58** tests in total.
 
 ---
 
@@ -44,15 +45,19 @@ The first word alone, 70 dimensions, beats a full 274-dimension bag of words (0.
 **2. Transfer learning: three regimes, and a lesson in method**  
 The from-scratch control reaches 0.379 against 0.407 for full fine-tuning, with σ = 0.086 on a 28-example test set. The table designates no winner, and we say so.
 
+**3. LoRA: six lines of `peft`, explained**  
+Rank 1 already works: 3.7 % of the parameters reach 0.369. And on a full fine-tune, 8 SVD directions out of 64 capture 88.7 % of `ΔW` — LoRA is a hypothesis about adaptation, and it is testable.
+
 ---
 
 ## Running it
 
 ```bash
-python -m src.transfert
+python -m src.lora
 
 python -m tests.test_traits
 python -m tests.test_transfert
+python -m tests.test_lora
 ```
 
 ---
