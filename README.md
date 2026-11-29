@@ -2,17 +2,17 @@
 
 Features, transfer, LoRA, in-context learning and example selection, all reimplemented in NumPy.
 
-**Léo Mégret** — implementation, French technical notes.  
-**Haeeul Hwang** — English documentation, Korean documentation, review.
+**Léo Mégret**  
+MSc Computational Linguistics, Université Paris Cité
 
-> **Repository status** — step 2 of 5, landed by Léo Mégret.
+> **Repository status** — step 2 of 5.
 
 ---
 
 ## Why this repository
 
-In his final Master's year, with Haeeul, Léo wrote six lines of `peft` to run a
-LoRA fine-tune. They worked. He could not have explained a single one of their
+In my final Master's year, in a pair lab, we wrote six lines of `peft` to run a
+LoRA fine-tune. They worked. I could not have explained a single one of their
 arguments.
 
 We then compared that LoRA with in-context learning, on two examples chosen by
@@ -21,16 +21,16 @@ hand and never questioned, and drew a conclusion from it.
 This repository takes that work up again, around a single question. How do you
 adapt a model to a task when you have neither much data nor much compute.
 
-It starts with what our submission did not contain: the simple method.
+I start with what our submission did not contain: the simple method.
 
 ---
 
 ## Steps
 
-| | Step | Modules | Tests | Landed by | Detailed note (French) |
-|---|---|---|---:|---|---|
-| **1** | The baseline to beat: features and logistic regression | `src/donnees.py`, `src/traits.py` | 26 | Léo | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
-| **2** | Transfer learning: three regimes, and a lesson in method | `src/transfert.py` | 14 | Léo | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
+| | Step | Modules | Tests | Detailed note (French) |
+|---|---|---|---:|---|
+| **1** | The baseline to beat: features and logistic regression | `src/donnees.py`, `src/traits.py` | 26 | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
+| **2** | Transfer learning: three regimes, and a lesson in method | `src/transfert.py` | 14 | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
 
 **40** tests in total.
 
@@ -57,25 +57,24 @@ python -m tests.test_transfert
 
 ---
 
-## How we work
+## How I work
 
-**Nothing to download.** The corpus is written into the code. All of
-Léo's Master's notebooks began with a `wget` to a university server or a Google
-Drive mount. Two years later, half of them no longer run.
+**Nothing to download.** The corpus is written into the code. All of my
+Master's notebooks began with a `wget` to a university server or a Google Drive
+mount. Two years later, half of them no longer run.
 
 **Nothing is claimed without a measurement.** Every figure in this file
 corresponds to a command you can re-run.
 
-**Mistakes in the original coursework are quoted, not erased.** Where a result
-that was handed in was wrong or incomplete, we say so and give the correct one.
+**Mistakes in my coursework are quoted, not erased.** Where a result I handed in
+was wrong or incomplete, I say so and give the correct one.
 
-**Negative results stay.** When an experiment shows the opposite of what we
-expected, we write down what we found.
+**Negative results stay.** When an experiment shows the opposite of what I
+expected, I write down what I found.
 
-**The code is commented in French**, because that is the language it was thought
-out in. The documentation is in English, and in Korean where Haeeul has caught
-up.
+**The code is commented in French**, because that is the language I thought it
+out in. The documentation is in English and in French.
 
 ---
 
-*Français : [README_FR.md](README_FR.md) · [CONTRIBUTORS.md](CONTRIBUTORS.md)*
+*Français : [README_FR.md](README_FR.md)*

@@ -19,7 +19,7 @@
 ## Origine universitaire
 
 - TP n°1 de Machine Learning 2 (M1), *Feature-Based Classification*.
-- TP n°1 de Machine Learning for NLP 3 (Marie Candito, M2), avec Haeeul Hwang.
+- TP n°1 de Machine Learning for NLP 3 (Marie Candito, M2), fait en binôme.
   Classer des définitions du Wiktionnaire en supersenses, en comparant un
   fine-tuning LoRA de FlauBERT à de l'apprentissage en contexte avec
   Qwen2.5-3B.

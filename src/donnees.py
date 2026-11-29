@@ -3,8 +3,8 @@ La tâche : classer des définitions de dictionnaire en catégories sémantiques
 
 D'où ça vient
 -------------
-TP n°1 de *Machine Learning for NLP 3* (Marie Candito, M2), réalisé avec
-Haeeul Hwang : classer des définitions du Wiktionnaire français en
+TP n°1 de *Machine Learning for NLP 3* (Marie Candito, M2), fait en binôme :
+classer des définitions du Wiktionnaire français en
 **supersenses** — des catégories sémantiques grossières comme `person`,
 `artifact`, `event`, `cognition`. Le TP demandait de comparer un fine-tuning
 LoRA de FlauBERT à de l'apprentissage en contexte avec Qwen2.5-3B.

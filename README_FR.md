@@ -2,16 +2,16 @@
 
 Traits, transfert, LoRA, apprentissage en contexte et sélection d'exemples, tous réimplémentés en NumPy.
 
-**Léo Mégret** — implémentation, notes techniques en français.  
-**Haeeul Hwang** — documentation anglaise, documentation coréenne, relecture.
+**Léo Mégret**  
+Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 2 sur 5, publiée par Léo Mégret.
+> **État du dépôt** — étape 2 sur 5.
 
 ---
 
 ## Pourquoi ce dépôt
 
-En M2, avec Haeeul, nous avons écrit six lignes de `peft` pour faire un
+En M2, dans un TP en binôme, nous avons écrit six lignes de `peft` pour faire un
 fine-tuning LoRA. Elles marchaient. Je n'aurais su expliquer aucun de leurs
 arguments.
 
@@ -29,10 +29,10 @@ Je commence par ce que notre rendu ne contenait pas : la méthode simple.
 
 ## Les étapes
 
-| | Étape | Modules | Tests | Publiée par | Note détaillée (français) |
-|---|---|---|---:|---|---|
-| **1** | La référence à battre : traits et régression logistique | `src/donnees.py`, `src/traits.py` | 26 | Léo | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
-| **2** | Apprentissage par transfert : trois régimes, et une leçon de méthode | `src/transfert.py` | 14 | Léo | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
+| | Étape | Modules | Tests | Note détaillée (français) |
+|---|---|---|---:|---|
+| **1** | La référence à battre : traits et régression logistique | `src/donnees.py`, `src/traits.py` | 26 | [`traits-et-regression-logistique`](notes/traits-et-regression-logistique.md) |
+| **2** | Apprentissage par transfert : trois régimes, et une leçon de méthode | `src/transfert.py` | 14 | [`apprentissage-par-transfert`](notes/apprentissage-par-transfert.md) |
 
 **40** tests au total.
 
@@ -59,7 +59,7 @@ python -m tests.test_transfert
 
 ---
 
-## Comment nous travaillons
+## Comment je travaille
 
 **Rien à télécharger.** Le corpus est écrit dans le code. Tous mes
 notebooks de master commençaient par un `wget` vers un serveur universitaire ou
@@ -75,9 +75,8 @@ j'avais rendu était faux ou incomplet, je le dis et je donne le bon.
 que j'attendais, j'écris ce que j'ai trouvé.
 
 **Le code est commenté en français**, parce que c'est la langue dans laquelle je
-l'ai pensé. La documentation est en anglais, et en coréen quand Haeeul est
-passée dessus.
+l'ai pensé. La documentation existe en anglais et en français.
 
 ---
 
-*English: [README.md](README.md) · [CONTRIBUTORS.md](CONTRIBUTORS.md)*
+*English : [README.md](README.md)*

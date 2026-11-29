@@ -2,7 +2,7 @@
 
 > Étape 2 sur 5 du dépôt.
 
-> **Où j'en suis.** La étape 1 a montré que le modèle plafonne par manque de
+> **Où j'en suis.** L'étape 1 a montré que le modèle plafonne par manque de
 > données. Le transfert est la réponse. Cette étape en mesure trois régimes,
 > et découvre au passage que sur 28 exemples de test, **aucune comparaison n'est
 > concluante**.
